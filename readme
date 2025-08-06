@@ -1,1 +1,6 @@
-this is read me file
+- Python 3 (or your language of choice)
+- NumPy (for vector/matrix operations)
+- Matplotlib (for optional plotting)
+
+Install dependencies:
+pip install numpy matplotlib
